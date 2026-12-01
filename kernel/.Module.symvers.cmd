@@ -1,0 +1,1 @@
+savedcmd_/home/mostafa/Desktop/c/kernel/Module.symvers :=  scripts/mod/modpost -M   -E     -o /home/mostafa/Desktop/c/kernel/Module.symvers -n -T /home/mostafa/Desktop/c/kernel/modules.order -i Module.symvers -e 
