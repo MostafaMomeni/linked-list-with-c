@@ -1,0 +1,1 @@
+savedcmd_/home/mostafa/Desktop/c/encrypted_gateway/gateway_module.mod := printf '%s\n'   gateway.o encryption.o | awk '!x[$$0]++ { print("/home/mostafa/Desktop/c/encrypted_gateway/"$$0) }' > /home/mostafa/Desktop/c/encrypted_gateway/gateway_module.mod

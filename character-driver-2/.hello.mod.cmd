@@ -1,1 +1,1 @@
-savedcmd_hello.mod := printf '%s\n'   hello.o | awk '!x[$$0]++ { print("./"$$0) }' > hello.mod
+savedcmd_/home/mostafa/Desktop/c/character-driver-2/hello.mod := printf '%s\n'   hello.o | awk '!x[$$0]++ { print("/home/mostafa/Desktop/c/character-driver-2/"$$0) }' > /home/mostafa/Desktop/c/character-driver-2/hello.mod

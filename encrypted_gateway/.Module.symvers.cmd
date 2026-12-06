@@ -1,0 +1,1 @@
+savedcmd_/home/mostafa/Desktop/c/encrypted_gateway/Module.symvers :=  scripts/mod/modpost -M   -E     -o /home/mostafa/Desktop/c/encrypted_gateway/Module.symvers -n -T /home/mostafa/Desktop/c/encrypted_gateway/modules.order -i Module.symvers -e 
