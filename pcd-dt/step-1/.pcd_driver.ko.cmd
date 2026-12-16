@@ -1,0 +1,1 @@
+savedcmd_pcd_driver.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/linux-headers-7.0.0-44-generic/scripts/module.lds -o pcd_driver.ko pcd_driver.o pcd_driver.mod.o .module-common.o

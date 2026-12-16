@@ -1,0 +1,12 @@
+/dts-v1/;
+
+/ {
+    compatible = "mostafa,pcd-board";
+    #address-cells = <1>;
+    #size-cells = <1>;
+
+    pcd_device {
+        compatible = "mostafa,pcd-device";
+        status = "okay";
+    };
+};
